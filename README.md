@@ -8,8 +8,8 @@ Les téléchargements publics sont actuellement des **versions de test**. Chaque
 
 | Système | Fichier à choisir |
 |---|---|
-| Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.4/a4i-PDF-0.1.38-rc.4-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.4/a4i-pdf-0.1.38-rc.4-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
-| Ubuntu 24.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.3/a4i-pdf-0.1.38-rc.3-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. |
+| Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.5/a4i-PDF-0.1.38-rc.5-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.5/a4i-pdf-0.1.38-rc.5-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
+| Ubuntu 24.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.5/a4i-pdf-0.1.38-rc.5-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. |
 | macOS | La version Apple Silicon est en cours de qualification. Aucun téléchargement public pour le moment. |
 
 L’installateur Windows de test ne porte pas encore de signature d’éditeur Authenticode. Windows peut donc afficher « Éditeur inconnu ». Les notes accompagnant chaque téléchargement indiquent sa version et ses conditions d’essai. [Toutes les versions](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases)
@@ -17,7 +17,7 @@ L’installateur Windows de test ne porte pas encore de signature d’éditeur A
 Sous Ubuntu, vous pouvez aussi lancer cette commande dans le dossier du téléchargement. APT installe les dépendances, dont OpenSSL et les modèles OCR français et anglais. Une connexion peut être nécessaire à cette étape.
 
 ```sh
-sudo apt install ./a4i-pdf-0.1.38-rc.3-ubuntu-24.04-amd64.deb
+sudo apt install ./a4i-pdf-0.1.38-rc.5-ubuntu-24.04-amd64.deb
 ```
 
 ## Première utilisation
@@ -30,7 +30,7 @@ L’application traite les documents sur votre appareil. La recherche de mises �
 
 ## Recevoir les mises à jour
 
-**Windows installé.** Dans la rc.4, ouvrez « À propos », puis « Rechercher des mises à jour ». Vous pouvez aussi activer la vérification automatique, au plus une fois par jour. L’installation d’une mise à jour demande votre accord. Si vous utilisez le ZIP portable, téléchargez la nouvelle archive depuis les versions publiques.
+**Windows installé.** Ouvrez « À propos », puis « Rechercher des mises à jour ». Vous pouvez aussi activer la vérification automatique, au plus une fois par jour. L’installation d’une mise à jour demande votre accord. Si vous utilisez le ZIP portable, téléchargez la nouvelle archive depuis les versions publiques.
 
 **Ubuntu.** Pour recevoir les prochaines candidates dans le gestionnaire de mises à jour, activez le dépôt APT de test après l’installation.
 
