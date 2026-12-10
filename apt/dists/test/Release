@@ -1,0 +1,20 @@
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: test
+Components: main
+Date: Thu, 10 Dec 2026 12:23:46 +0000
+Label: a4i PDF
+Origin: artwai
+Suite: test
+MD5Sum:
+ 246d5aa074015fb63612b9eda1aca656             1442 main/binary-amd64/Packages
+ 51682ada1d943fa8ed771b7ad4335ef7              843 main/binary-amd64/Packages.gz
+SHA1:
+ 5e705c27e2bbf4c647e498b4334af3a7c02cad83             1442 main/binary-amd64/Packages
+ e60ce7580b271d0a90f8d5843a47d3b5e2d623ae              843 main/binary-amd64/Packages.gz
+SHA256:
+ ebf2f534b552defb1bb9fdc3293d7d840d4296558e557f122a68dffa5c25910e             1442 main/binary-amd64/Packages
+ cbbef8008a3fc53fcb3aa879980d2ad03720d3a09d02bea3a09966664071a91f              843 main/binary-amd64/Packages.gz
+SHA512:
+ fb5a689747c01346e3e3baef3eab784c822b9748dd52743a01a5c0e5f72f08871bcbf8239ecff0ef5e7cdee59d3d2ddc32728c93efea7d9b75b8c1cc11b0fbfb             1442 main/binary-amd64/Packages
+ cd854a911c3b7d1c901e344ab253d8a051b7d98c80fe19be254250d9907c6b57102058cd26dc62cd0b1149ad75ae0ad750f4cff7e79cdcdcda9b0442ef486506              843 main/binary-amd64/Packages.gz
