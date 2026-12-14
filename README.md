@@ -8,8 +8,8 @@ Les téléchargements publics sont actuellement des **versions de test**. Chaque
 
 | Système | Fichier à choisir |
 |---|---|
-| Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.6/a4i-PDF-0.1.38-rc.6-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.6/a4i-pdf-0.1.38-rc.6-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
-| Ubuntu 24.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.6/a4i-pdf-0.1.38-rc.6-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. |
+| Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.7/a4i-PDF-0.1.38-rc.7-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.7/a4i-pdf-0.1.38-rc.7-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
+| Ubuntu 24.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.7/a4i-pdf-0.1.38-rc.7-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. |
 | macOS | La version Apple Silicon est en cours de qualification. Aucun téléchargement public pour le moment. |
 
 L’installateur Windows de test ne porte pas encore de signature d’éditeur Authenticode. Windows peut donc afficher « Éditeur inconnu ». Les notes accompagnant chaque téléchargement indiquent sa version et ses conditions d’essai. [Toutes les versions](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases)
@@ -17,7 +17,7 @@ L’installateur Windows de test ne porte pas encore de signature d’éditeur A
 Sous Ubuntu, vous pouvez aussi lancer cette commande dans le dossier du téléchargement. APT installe les dépendances, dont OpenSSL et les modèles OCR français et anglais. Une connexion peut être nécessaire à cette étape.
 
 ```sh
-sudo apt install ./a4i-pdf-0.1.38-rc.6-ubuntu-24.04-amd64.deb
+sudo apt install ./a4i-pdf-0.1.38-rc.7-ubuntu-24.04-amd64.deb
 ```
 
 ## Première utilisation
@@ -44,3 +44,11 @@ La clé de signature est limitée à ce dépôt. Son empreinte est `FEC4 3A13 90
 ## Préparer un retour de test
 
 Indiquez le système, la version d’a4i PDF, le mode utilisé et les étapes pour reproduire le problème. Pour un décalage sur la page, précisez aussi le numéro de page et le zoom. Un exemple synthétique permet de reproduire le comportement tout en gardant vos documents personnels et certificats privés. [Site d’artwaï](https://artwai.com)
+
+Pour diagnostiquer une page, lancez le programme avec `--debug`, par exemple `.\a4i-pdf.exe --debug` depuis le dossier du portable Windows ou `a4i-pdf --debug` sous Ubuntu. Dans le volet **Document**, ouvrez **Assistance · Diagnostic local** et choisissez **Analyser cette page**. Relisez le rapport avant de le partager. Il contient uniquement des caractéristiques techniques et des compteurs. Le prochain lancement ordinaire masque de nouveau cette commande.
+
+Avec l’installation Windows par défaut, utilisez cette commande PowerShell pour ouvrir le mode diagnostic.
+
+```powershell
+& "$env:LOCALAPPDATA\Programs\artwai\a4i PDF\a4i-pdf.exe" --debug
+```
