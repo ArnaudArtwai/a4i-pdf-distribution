@@ -2,19 +2,19 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: test
 Components: main
-Date: Tue, 15 Dec 2026 09:17:43 +0000
+Date: Tue, 15 Dec 2026 16:34:22 +0000
 Label: a4i PDF
 Origin: artwai
 Suite: test
 MD5Sum:
- 6a57fe027a67dd21042fea88821b7cbf             1442 main/binary-amd64/Packages
- a27f210791a2610ecc25bd69ef2a634b              844 main/binary-amd64/Packages.gz
+ 8d42f7ac963f30a3674d9b686b1577cb             1446 main/binary-amd64/Packages
+ 5904d267ed8c7a5694067610409232ee              846 main/binary-amd64/Packages.gz
 SHA1:
- a34f517c19e27c303d8a402e50f8db18096dfb89             1442 main/binary-amd64/Packages
- 57f4afce4b35767a04ee93d42ca29f607af537a2              844 main/binary-amd64/Packages.gz
+ 7962b10c1ec8e7dbf54fba0f30434f226446f8ea             1446 main/binary-amd64/Packages
+ ba2f37e344386966503bbf83684987bd53ee493d              846 main/binary-amd64/Packages.gz
 SHA256:
- 9c9beac87ec18dee180f4a94d0fb9d082934988fed4e7b8427258f8d3ca27b19             1442 main/binary-amd64/Packages
- 37fd31d5904ab8eb050cf313445213bd3f6a30bd7d99e8e294cf211f5b9763df              844 main/binary-amd64/Packages.gz
+ 738176d55c90aa29de394b3d240232bb00f2cf820a392517a3dcf76e45216cf0             1446 main/binary-amd64/Packages
+ a322fa85f4ada43073bb9e8694f2fe7d53ea82ae7a024ae418352933236fd4b0              846 main/binary-amd64/Packages.gz
 SHA512:
- d832e7d12d19ae8a11e5012808be1a3dc61919468d4327d773ba479ccf4f34e4900a67db75405b412754a789a31fa15090a65ee5734d17ada974009f8afd1c6e             1442 main/binary-amd64/Packages
- 143ba1bce1d1c7bbf1a043d64d373b1c978c0b7bd70b296dcc5001c296de72764baa349ffb1685f89dfd3875deef0a1832ffe2c2cdf122a63839e4c6042df844              844 main/binary-amd64/Packages.gz
+ 15a87fda17037a826de35081bd594ad5cce47584286c143d5bf0540236b743f26c0e386fddd1d767168c334aa51419445f383650b4f872d28690a442d7343381             1446 main/binary-amd64/Packages
+ 78b2caf406e6e2d9836a93800ed46416db215db00b2864a5218700aad3719042be889da18b12e9065ff5cd6547c2023a7947d987bd042b34a473dd893e9edb9e              846 main/binary-amd64/Packages.gz
