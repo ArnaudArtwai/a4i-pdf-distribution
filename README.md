@@ -9,7 +9,7 @@ Les téléchargements publics sont actuellement des **versions de test**. Chaque
 | Système | Fichier à choisir |
 |---|---|
 | Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.15/a4i-PDF-0.1.38-rc.15-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.15/a4i-pdf-0.1.38-rc.15-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
-| Ubuntu 24.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.15/a4i-pdf-0.1.38-rc.15-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. |
+| Ubuntu 24.04 et 26.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.15/a4i-pdf-0.1.38-rc.15-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. Le même DEB sert aux deux versions d’Ubuntu. |
 | Linux portable x86_64 | [AppImage](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.15/a4i-pdf-0.1.38-rc.15-x86_64.AppImage) testée sur Ubuntu 24.04 et 26.04, sous X11 et Wayland. |
 | macOS Apple Silicon | [DMG de développement](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.15/a4i-PDF-0.1.38-rc.15-macos-arm64-developpement.dmg) pour essais techniques. Ce paquet possède une signature ad hoc. Apple ne l’a pas notarisé et macOS peut en bloquer l’ouverture. |
 
