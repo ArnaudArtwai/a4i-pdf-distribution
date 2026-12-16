@@ -1,0 +1,29 @@
+Package: a4i-pdf-archive
+Architecture: all
+Version: 0.1.38~rc.13+test
+Maintainer: artwaï
+Filename: pool/test/a4i-pdf-archive_0.1.38~rc.13+test_all.deb
+Size: 1076
+MD5sum: c82d80b3c715695f40fba7d6406a9b66
+SHA1: 5b23b9a263047f98b51c13303d2515e5d738b2dd
+SHA256: 6a00cbaa3728379c92b694392cf4e1f969b8fec79e3e0bf4f2bbe920a8f9c680
+SHA512: e82f5e0d23457b7d844422dd90ebdd7a56b365da316bc84839511989129531c1f6f1e2ebfebcaaedeec2ece31e5fd842fcdcb3cf2a17269887d1583449cc692a
+Description: Activer le canal test de mises à jour a4i PDF
+
+Package: a4i-pdf
+Architecture: amd64
+Version: 0.1.38~rc.13
+Priority: optional
+Section: utils
+Maintainer: artwaï
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libxkbcommon0, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxkbcommon-x11-0, openssl (>= 3), openssl (<< 4), tesseract-ocr, tesseract-ocr-fra, tesseract-ocr-eng, curl
+Recommends: xdg-desktop-portal, xdg-desktop-portal-gtk | xdg-desktop-portal-backend, gnome-keyring | org.freedesktop.secrets
+Suggests: libreoffice, bubblewrap
+Filename: pool/test/a4i-pdf_0.1.38~rc.13_amd64.deb
+Size: 10881120
+MD5sum: f7c2fd7456d1c9781cfb37ee0477bdb9
+SHA1: 1c65dab2158489f73acc534b26740c45dfc6b6df
+SHA256: 3cb36978e5987be7ba399f243fe4283e98905b48d05ca7cbf8ce2bf8cf45752d
+SHA512: 975846cbaea5e5d83a91834853c7abe4ffd4c0e27bca01283153c7c1df4b1d2a43fab3c78e8ca461385ee8f05dbda1edd31de0631ad1ac9d433d22fd633ffcfb
+Description: Remplir et organiser des PDF localement
+
