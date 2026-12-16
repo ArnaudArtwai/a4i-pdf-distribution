@@ -8,8 +8,9 @@ Les téléchargements publics sont actuellement des **versions de test**. Chaque
 
 | Système | Fichier à choisir |
 |---|---|
-| Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.11/a4i-PDF-0.1.38-rc.11-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.11/a4i-pdf-0.1.38-rc.11-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
-| Ubuntu 24.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.11/a4i-pdf-0.1.38-rc.11-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. |
+| Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.13/a4i-PDF-0.1.38-rc.13-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.13/a4i-pdf-0.1.38-rc.13-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
+| Ubuntu 24.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.13/a4i-pdf-0.1.38-rc.13-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. |
+| Linux portable x86_64 | [AppImage](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.13/a4i-pdf-0.1.38-rc.13-x86_64.AppImage) testée sur Ubuntu 24.04. |
 | macOS | La version Apple Silicon est en cours de qualification. Aucun téléchargement public pour le moment. |
 
 L’installateur Windows de test ne porte pas encore de signature d’éditeur Authenticode. Windows peut donc afficher « Éditeur inconnu ». Les notes accompagnant chaque téléchargement indiquent sa version et ses conditions d’essai. [Toutes les versions](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases)
@@ -17,8 +18,17 @@ L’installateur Windows de test ne porte pas encore de signature d’éditeur A
 Sous Ubuntu, vous pouvez aussi lancer cette commande dans le dossier du téléchargement. APT installe les dépendances, dont OpenSSL et les modèles OCR français et anglais. Une connexion peut être nécessaire à cette étape.
 
 ```sh
-sudo apt install ./a4i-pdf-0.1.38-rc.11-ubuntu-24.04-amd64.deb
+sudo apt install ./a4i-pdf-0.1.38-rc.13-ubuntu-24.04-amd64.deb
 ```
+
+Pour utiliser l’AppImage, ouvrez un terminal dans le dossier du téléchargement :
+
+```sh
+chmod +x a4i-pdf-0.1.38-rc.13-x86_64.AppImage
+./a4i-pdf-0.1.38-rc.13-x86_64.AppImage
+```
+
+Si le montage FUSE est indisponible, ajoutez `--appimage-extract-and-run` à la commande de lancement. L’AppImage ouvre et édite les PDF sans installation d’a4i. L’OCR utilise Tesseract et les modèles français ou anglais du poste. La signature par certificat utilise OpenSSL 3. Pour une mise à jour, fermez l’application et remplacez le fichier.
 
 ## Première utilisation
 
