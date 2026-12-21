@@ -1,29 +1,29 @@
 Package: a4i-pdf-archive
 Architecture: all
-Version: 0.1.38~rc.17+test
+Version: 0.1.38~rc.18+test
 Maintainer: artwaï
-Filename: pool/test/a4i-pdf-archive_0.1.38~rc.17+test_all.deb
-Size: 1076
-MD5sum: 06d3cccd15b72639ab35015b6e6be251
-SHA1: 2e7748da7517d9b3ba9588fabc8cdbf2d4b12ffb
-SHA256: 266667f69961086e1057336c3216bf855cc9b2f734c23f7f93b7fb7cf4a9d342
-SHA512: 5065f316910e05ebcbe0d12a649be8cf5139e1d0c5c38f6702f0398030e215dc1b24dd1eff5f7969c19bea20d3d65efd9b8b58d1397bc724b30551f7c0297ff4
+Filename: pool/test/a4i-pdf-archive_0.1.38~rc.18+test_all.deb
+Size: 1078
+MD5sum: 3ec90d475f08d6f8ac01f62c4a902c23
+SHA1: d9aeb704e27ebac1ebe47b0254f2e67caf1608a0
+SHA256: 23b0fa957508b6bb42b88f5cd6e882345a2eba9fb4165b8c558091776e3fbc45
+SHA512: 0755ce208a61d62abeb9f1aedb9427b018246932d0162df3a21a2e988a04789df8aef15be51cdab51700d233c16ec557683271ce3b2c4c5d92333374f37ead70
 Description: Activer le canal test de mises à jour a4i PDF
 
 Package: a4i-pdf
 Architecture: amd64
-Version: 0.1.38~rc.17
+Version: 0.1.38~rc.18
 Priority: optional
 Section: utils
 Maintainer: artwaï
 Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libxkbcommon0, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxkbcommon-x11-0, openssl (>= 3), openssl (<< 4), tesseract-ocr, tesseract-ocr-fra, tesseract-ocr-eng, curl
 Recommends: xdg-desktop-portal, xdg-desktop-portal-gtk | xdg-desktop-portal-backend, gnome-keyring | org.freedesktop.secrets
 Suggests: libreoffice, bubblewrap
-Filename: pool/test/a4i-pdf_0.1.38~rc.17_amd64.deb
-Size: 10857834
-MD5sum: 0e278e7db19ad67f6719eefe80d6bf01
-SHA1: bceadf03baecadc3b618f39179e050b746687631
-SHA256: ec92b578b87ebafd73010e86f1eafc71c3fdbdc17aaf9fdc468b65f27c171eeb
-SHA512: e1874f08cc6f9139ea309ad569865399d9e1cfb7d6933f1d55a74d4279dba6117aeeb1d66ae418012eed0682fecefc7d07f5be34aa78b0d591d57fef8187f984
+Filename: pool/test/a4i-pdf_0.1.38~rc.18_amd64.deb
+Size: 11038576
+MD5sum: e32e511267cfd9089532db182ebe83d5
+SHA1: c995d84f860be38b22e0bee67388487813a14d61
+SHA256: f00eb225e50a631520d8cfd9c5189c99087c296312d7ea2293c2449194748517
+SHA512: 7f80166a203f9212a7441188e98057141c5fc91754e09c398c2fc5f3d72d717f9c07a5143a822162b1cd57cbde11475f606ad23354a59a1fc5c78748d5b78889
 Description: Remplir et organiser des PDF localement
 
