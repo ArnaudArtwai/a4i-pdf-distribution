@@ -5,26 +5,26 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: test
 Components: main
-Date: Mon, 28 Dec 2026 17:09:39 +0000
+Date: Mon, 28 Dec 2026 19:07:29 +0000
 Label: a4i PDF
 Origin: artwai
 Suite: test
 MD5Sum:
- 9a87e961d814d41384a52d5bd0db07f8             1447 main/binary-amd64/Packages
- 71c015e8e04138fc66ca0d940e5cd6e7              847 main/binary-amd64/Packages.gz
+ 92d84d8ab6df63df06b33b5f9ab0a9fd             1447 main/binary-amd64/Packages
+ 72a2a6bd6d0f73586ee86a56ddc97ed0              848 main/binary-amd64/Packages.gz
 SHA1:
- 17a54bc9aeeb08e64d27a312018388d0eda2f400             1447 main/binary-amd64/Packages
- 1034f92e26ec885b678f6109bc6e1c6cd9eb183f              847 main/binary-amd64/Packages.gz
+ 23df92da855b67fe1e3217de19b9cb1b63224e69             1447 main/binary-amd64/Packages
+ bcca70043454df1002db427f26157adf77ea9ca3              848 main/binary-amd64/Packages.gz
 SHA256:
- 7caacbcd4c619bc05224318e31dc9585118db7092befe0b87e8b5a2e76112c03             1447 main/binary-amd64/Packages
- d87a4d334d01cb1d92d930d01190778c6cf2aa7ea702a7e8a1acc8ee5aaa69d0              847 main/binary-amd64/Packages.gz
+ 09ca729ebf943d42515bec9102afa6d273820b81935df4c0fc14564db53d55f4             1447 main/binary-amd64/Packages
+ 49c9c7cc5007fd680829b193d8ed60eeeb1fb9928ba314d049501a63c26c09d9              848 main/binary-amd64/Packages.gz
 SHA512:
- 070736fba0fca8279c4a0e7711fbcd78eadd164261527dafb0ee8879c041c245f91db3083b4c0cff1f985269d06de1975adf02f820104ad7adbee85359d54433             1447 main/binary-amd64/Packages
- 60712f407e31c18ce47703baae8bb7e2522f4a7830413c31e4fadf27df257225a8d4e58ea6cae48e5dfa79c0ec0bf3168296a31bdf35a5e35cc2b390e7d5785f              847 main/binary-amd64/Packages.gz
+ 34a4421cc1060d64c87494b659a9f424cba35d6592454cc48f5eaa14429ce7eca13f302e3a66b532030cc4953e9c1683c36a93d94d6a9a672c030258172740ff             1447 main/binary-amd64/Packages
+ e5fb765de3a222ef2b6638be55d8b8acb135f899bec55617b958226f924df2b81daf1e1d0a018914766c67c5eb11e98c4454956492ed0c1b4dd54750b5cc5a76              848 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQT+xDoTkPrpGEIbGpujBRrbDi7gAgUCazKX0wAKCRCjBRrbDi7g
-AhLTAQD5aQeXxl5rh0HEx72HgZDD8TIkk1qF2ieb6ErhH0NFMAEA9lon6hOA3SA2
-iqHdPYh3UoIcHZ7OdtbGhNNVOx7+hww=
-=tzCC
+iHUEARYKAB0WIQT+xDoTkPrpGEIbGpujBRrbDi7gAgUCazKzcQAKCRCjBRrbDi7g
+AlpZAP9XbQIfN4keL9iKzZlq2vP0qMKvtSoIq5JI5Pf8U+XMwQD+I4lRUwKxB5b5
+e4q2tV/wHY1Vf8coQt5RA3YBQUnFEwE=
+=p0l/
 -----END PGP SIGNATURE-----
