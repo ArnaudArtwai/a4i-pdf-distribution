@@ -1,29 +1,29 @@
 Package: a4i-pdf-archive
 Architecture: all
-Version: 0.1.38~rc.21+test
+Version: 0.1.38~rc.22+test
 Maintainer: artwaï
-Filename: pool/test/a4i-pdf-archive_0.1.38~rc.21+test_all.deb
+Filename: pool/test/a4i-pdf-archive_0.1.38~rc.22+test_all.deb
 Size: 1076
-MD5sum: cfe2dfa7eea9891d2b0d5537a9736d36
-SHA1: 25a3071bd454c8015c34bbc6dbedfcd545e33c00
-SHA256: 79b66f124cbd58782405f37d27f16034bb3a3963c31ef6d519bfde610b0f69f2
-SHA512: fdc29478088a9e69f55e88f54050d5c96453d89b3f7e92834fc291eafceda7dce8318fef8d5f69ea697a76e237d5b4a0724b618d1ca774313dd8a32e6354e59a
-Description: Activer le canal test de mises à jour a4i PDF
+MD5sum: bc5f846ce74207fd9b08f1c38aa06cc9
+SHA1: 6189e5125ab4ef60d2553607316a48c4f0e2332b
+SHA256: da43f75d22c7cf18befdfc4a820ee1906bc0a67c134b474792d704fd2792db3d
+SHA512: da70f0d7a9c342ddc58b5d9b4bdc859047340a4f552e4f9632cfce4ce7c846b4afb97c237500e1c867af7c5f2a19dda100c7692bf27defbfb4d60aea7dec1b7a
+Description: Activer le canal test de mises à jour Fichu PDF
 
 Package: a4i-pdf
 Architecture: amd64
-Version: 0.1.38~rc.21
+Version: 0.1.38~rc.22
 Priority: optional
 Section: utils
 Maintainer: artwaï
 Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libxkbcommon0, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxkbcommon-x11-0, openssl (>= 3), openssl (<< 4), tesseract-ocr, tesseract-ocr-fra, tesseract-ocr-eng, curl
 Recommends: xdg-desktop-portal, xdg-desktop-portal-gtk | xdg-desktop-portal-backend, gnome-keyring | org.freedesktop.secrets
 Suggests: libreoffice, bubblewrap
-Filename: pool/test/a4i-pdf_0.1.38~rc.21_amd64.deb
-Size: 11089072
-MD5sum: f0b7774affed198586955f26da3489d4
-SHA1: 18af227873c73d8ac19bcb75cd06967602cb60b0
-SHA256: 45588fa44519872b10d04af96b0388d7312c0e599df6c5e53d318bfc7691801b
-SHA512: e793367a033f39c007be48f05bb96afac49ac4b845cf0b9ce9ea70ca2b6782fcf5a3ab84f09b87a290f58b05a7e5b0b0ca3780800cbd60e8a4db1c551dbf461e
-Description: Remplir et organiser des PDF localement
+Filename: pool/test/a4i-pdf_0.1.38~rc.22_amd64.deb
+Size: 12784150
+MD5sum: 3408801cb0e3bb8b51862a8fcd1064ff
+SHA1: 382f65e7ef755527fb6519e5d15528bd612d2317
+SHA256: 25d79969618527db912e4e509ed28ffafbb522b163c26547da8218947728364b
+SHA512: 1c076e3060324a209a015f85e9d79f424ced670e43e296940c15ec2e4bef21ef70bdab6c4848e73568bcba2c8817db788a84f2e7263b74935c399de10f288112
+Description: Fichu PDF, éditeur local de documents PDF
 
