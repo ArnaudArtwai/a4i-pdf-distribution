@@ -1,40 +1,46 @@
-# a4i PDF
+# Fichu PDF
 
-a4i PDF est un logiciel de bureau d’artwaï pour travailler directement sur un PDF. Vous pouvez remplir un formulaire, signer à la souris, corriger un passage ou réunir plusieurs documents. Les modifications s’exportent dans une copie, ce qui permet de conserver l’original.
+Fichu PDF est un logiciel de bureau d’artwaï pour travailler directement sur un PDF. Vous pouvez remplir un formulaire, signer à la souris, corriger un passage ou réunir plusieurs documents. Les modifications s’exportent dans une copie, ce qui permet de conserver l’original.
 
-## Télécharger
+**a4i PDF devient Fichu PDF.** Si vous avez installé a4i PDF, utilisez le menu « À propos » pour rechercher la mise à jour. Le programme conserve le dossier existant et les préférences. Les noms de fichiers et les commandes gardent `a4i-pdf` pour assurer la continuité des mises à jour.
+
+## Télécharger la version de test 0.1.38-rc.22
 
 Les téléchargements publics sont actuellement des **versions de test**. Chaque page de version fournit aussi les empreintes SHA-256 des fichiers.
 
 | Système | Fichier à choisir |
 |---|---|
-| Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.21/a4i-PDF-0.1.38-rc.21-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.21/a4i-pdf-0.1.38-rc.21-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
-| Ubuntu 24.04 et 26.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.21/a4i-pdf-0.1.38-rc.21-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. Le même DEB sert aux deux versions d’Ubuntu. |
-| Linux portable x86_64 | [AppImage](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.21/a4i-pdf-0.1.38-rc.21-x86_64.AppImage) pour Ubuntu 24.04 et 26.04. La recette de cette version vérifie l’ouverture d’un PDF sous X11 sur les deux versions d’Ubuntu. |
-| macOS Apple Silicon | [DMG de développement](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.21/a4i-PDF-0.1.38-rc.21-macos-arm64-developpement.dmg) pour essais techniques. Ce paquet possède une signature ad hoc. Apple ne l’a pas notarisé et macOS peut en bloquer l’ouverture. |
+| Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.22/a4i-PDF-0.1.38-rc.22-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.22/a4i-pdf-0.1.38-rc.22-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
+| Ubuntu 24.04 et 26.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.22/a4i-pdf-0.1.38-rc.22-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. Le binaire a été vérifié avec les bibliothèques des deux versions. |
+| Linux portable x86_64 | [AppImage](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.22/a4i-pdf-0.1.38-rc.22-x86_64.AppImage) pour Ubuntu 24.04 et 26.04. L’ouverture d’un PDF a été vérifiée sous X11 sur les deux versions. |
+| macOS Apple Silicon | [Ancien DMG de développement a4i PDF rc.21](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.21/a4i-PDF-0.1.38-rc.21-macos-arm64-developpement.dmg) pour essais techniques. Ce paquet possède une signature ad hoc. Apple ne l’a pas notarisé et macOS peut en bloquer l’ouverture. |
 
 L’installateur Windows de test ne porte pas encore de signature d’éditeur Authenticode. Windows peut donc afficher « Éditeur inconnu ». Les notes accompagnant chaque téléchargement indiquent sa version et ses conditions d’essai. [Toutes les versions](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases)
 
 Sous Ubuntu, vous pouvez aussi lancer cette commande dans le dossier du téléchargement. APT installe les dépendances, dont OpenSSL et les modèles OCR français et anglais. Une connexion peut être nécessaire à cette étape.
 
 ```sh
-sudo apt install ./a4i-pdf-0.1.38-rc.21-ubuntu-24.04-amd64.deb
+sudo apt install ./a4i-pdf-0.1.38-rc.22-ubuntu-24.04-amd64.deb
 ```
 
 Pour utiliser l’AppImage, ouvrez un terminal dans le dossier du téléchargement :
 
 ```sh
-chmod +x a4i-pdf-0.1.38-rc.21-x86_64.AppImage
-./a4i-pdf-0.1.38-rc.21-x86_64.AppImage
+chmod +x a4i-pdf-0.1.38-rc.22-x86_64.AppImage
+./a4i-pdf-0.1.38-rc.22-x86_64.AppImage
 ```
 
-Si le montage FUSE est indisponible, ajoutez `--appimage-extract-and-run` à la commande de lancement. L’AppImage ouvre et édite les PDF sans installation d’a4i. L’OCR utilise Tesseract et les modèles français ou anglais du poste. La signature par certificat utilise OpenSSL 3. Pour une mise à jour, fermez l’application et remplacez le fichier.
+Si le montage FUSE est indisponible, ajoutez `--appimage-extract-and-run` à la commande de lancement. L’AppImage ouvre et édite les PDF sans installation. L’OCR utilise Tesseract et les modèles français ou anglais du poste. La signature par certificat utilise OpenSSL 3. Pour une mise à jour, fermez l’application et remplacez le fichier.
 
-**Nouveautés de la rc.21.** Pendant l’export, les commandes de l’atelier restent accessibles au clic et au clavier. L’accueil, les onglets et le menu « À propos » redeviennent disponibles dès que vous fermez l’atelier.
+**Nouveautés de la rc.22.** La recherche retrouve davantage de lignes dans les documents qui utilisent plusieurs grandes polices. Le lecteur affiche certaines mentions ajoutées par d’autres applications même quand leur apparence manque. Avant de livrer une copie, Fichu PDF vérifie que les ressources référencées sont présentes.
 
-Pour convertir un fichier Office sous Windows, le complément facultatif utilise Docker Desktop en mode Linux. Le guide dans l’archive explique comment préparer l’image locale. [Télécharger le kit Office](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.21/a4i-pdf-0.1.38-rc.21-kit-office.zip)
+Pour convertir un fichier Office sous Windows, le complément facultatif utilise Docker Desktop en mode Linux. Le guide dans l’archive explique comment préparer l’image locale. [Télécharger le kit Office](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.22/a4i-pdf-0.1.38-rc.22-kit-office.zip)
 
 ## Première utilisation
+
+![Remplissage d’un formulaire avec Fichu PDF](remplissage.png)
+
+[Voir l’accueil](accueil.png) · [Voir la lecture en thème sombre](lecture.png)
 
 1. **Ouvrez un PDF** en le déposant dans la fenêtre. En lecture, faites défiler les pages ou cliquez sur une miniature. « Largeur de page » et « Page entière » adaptent le document à votre écran.
 2. **Choisissez le geste qui vous intéresse.** Dans « Remplir et signer », cliquez sur une ligne pour écrire ou placez une signature. Dans « Modifier », sélectionnez un passage reconnu et double-cliquez dessus pour le corriger. Une page scannée peut nécessiter un OCR pour rendre son texte recherchable. La possibilité de corriger les lettres imprimées dépend de la structure du PDF.
@@ -63,12 +69,12 @@ La clé de signature est limitée à ce dépôt. Son empreinte est `FEC4 3A13 90
 
 ## Préparer un retour de test
 
-Indiquez le système, la version d’a4i PDF, le mode utilisé et les étapes pour reproduire le problème. Pour un décalage sur la page, précisez aussi le numéro de page et le zoom. Un exemple synthétique permet de reproduire le comportement tout en gardant vos documents personnels et certificats privés. [Site d’artwaï](https://artwai.com)
+Indiquez le système, la version de Fichu PDF, le mode utilisé et les étapes pour reproduire le problème. Pour un décalage sur la page, précisez aussi le numéro de page et le zoom. Un exemple synthétique permet de reproduire le comportement tout en gardant vos documents personnels et certificats privés. [Site d’artwaï](https://artwai.com)
 
 Pour diagnostiquer une page, lancez le programme avec `--debug`, par exemple `.\a4i-pdf.exe --debug` depuis le dossier du portable Windows ou `a4i-pdf --debug` sous Ubuntu. Dans le volet **Document**, ouvrez **Assistance · Diagnostic local** et choisissez **Analyser cette page**. Relisez le rapport avant de le partager. Il contient uniquement des caractéristiques techniques et des compteurs. Le prochain lancement ordinaire masque de nouveau cette commande.
 
-Avec l’installation Windows par défaut, utilisez cette commande PowerShell pour ouvrir le mode diagnostic.
+Pour une nouvelle installation Windows, utilisez cette commande PowerShell. Si vous avez mis à jour a4i PDF, gardez le nom du dossier de votre installation précédente.
 
 ```powershell
-& "$env:LOCALAPPDATA\Programs\artwai\a4i PDF\a4i-pdf.exe" --debug
+& "$env:LOCALAPPDATA\Programs\artwai\Fichu PDF\a4i-pdf.exe" --debug
 ```
