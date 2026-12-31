@@ -4,15 +4,15 @@ Fichu PDF est un logiciel de bureau d’artwaï pour travailler directement sur 
 
 **a4i PDF devient Fichu PDF.** Si vous avez installé a4i PDF, utilisez le menu « À propos » pour rechercher la mise à jour. Le programme conserve le dossier existant et les préférences. Les noms de fichiers et les commandes gardent `a4i-pdf` pour assurer la continuité des mises à jour.
 
-## Télécharger la version de test 0.1.38-rc.23
+## Télécharger la version de test 0.1.38-rc.24
 
 Les téléchargements publics sont actuellement des **versions de test**. Chaque page de version fournit aussi les empreintes SHA-256 des fichiers.
 
 | Système | Fichier à choisir |
 |---|---|
-| Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.23/a4i-PDF-0.1.38-rc.23-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.23/a4i-pdf-0.1.38-rc.23-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
-| Ubuntu 24.04 et 26.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.23/a4i-pdf-0.1.38-rc.23-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. Le binaire a été vérifié avec les bibliothèques des deux versions. |
-| Linux portable x86_64 | [AppImage](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.23/a4i-pdf-0.1.38-rc.23-x86_64.AppImage) pour Ubuntu 24.04 et 26.04. L’ouverture d’un PDF a été vérifiée sous X11 sur les deux versions. |
+| Windows x64 | [Installateur Windows](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.24/a4i-PDF-0.1.38-rc.24-windows-x64.exe) pour une installation par utilisateur avec OCR, signature par certificat et canal de mise à jour. [Archive ZIP portable](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.24/a4i-pdf-0.1.38-rc.24-x86_64-pc-windows-msvc.zip) pour un essai sans installation. |
+| Ubuntu 24.04 et 26.04 x64 | [Paquet Debian](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.24/a4i-pdf-0.1.38-rc.24-ubuntu-24.04-amd64.deb) à ouvrir avec le gestionnaire de logiciels. Le binaire a été vérifié avec les bibliothèques des deux versions. |
+| Linux portable x86_64 | [AppImage](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.24/a4i-pdf-0.1.38-rc.24-x86_64.AppImage) pour Ubuntu 24.04 et 26.04. L’ouverture d’un PDF a été vérifiée sous X11 sur les deux versions. |
 | macOS Apple Silicon | [Ancien DMG de développement a4i PDF rc.21](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.21/a4i-PDF-0.1.38-rc.21-macos-arm64-developpement.dmg) pour essais techniques. Ce paquet possède une signature ad hoc. Apple ne l’a pas notarisé et macOS peut en bloquer l’ouverture. |
 
 L’installateur Windows de test ne porte pas encore de signature d’éditeur Authenticode. Windows peut donc afficher « Éditeur inconnu ». Les notes accompagnant chaque téléchargement indiquent sa version et ses conditions d’essai. [Toutes les versions](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases)
@@ -20,21 +20,21 @@ L’installateur Windows de test ne porte pas encore de signature d’éditeur A
 Sous Ubuntu, vous pouvez aussi lancer cette commande dans le dossier du téléchargement. APT installe les dépendances, dont OpenSSL et les modèles OCR français et anglais. Une connexion peut être nécessaire à cette étape.
 
 ```sh
-sudo apt install ./a4i-pdf-0.1.38-rc.23-ubuntu-24.04-amd64.deb
+sudo apt install ./a4i-pdf-0.1.38-rc.24-ubuntu-24.04-amd64.deb
 ```
 
 Pour utiliser l’AppImage, ouvrez un terminal dans le dossier du téléchargement :
 
 ```sh
-chmod +x a4i-pdf-0.1.38-rc.23-x86_64.AppImage
-./a4i-pdf-0.1.38-rc.23-x86_64.AppImage
+chmod +x a4i-pdf-0.1.38-rc.24-x86_64.AppImage
+./a4i-pdf-0.1.38-rc.24-x86_64.AppImage
 ```
 
 Si le montage FUSE est indisponible, ajoutez `--appimage-extract-and-run` à la commande de lancement. L’AppImage ouvre et édite les PDF sans installation. L’OCR utilise Tesseract et les modèles français ou anglais du poste. La signature par certificat utilise OpenSSL 3. Pour une mise à jour, fermez l’application et remplacez le fichier.
 
-**Nouveautés de la rc.23.** Les onglets de travail sont mieux espacés. Pendant la correction d’un paragraphe, seules les commandes utiles restent près du texte. Les métadonnées et les résultats de recherche sont plus lisibles dans les volets. La mascotte et le logo s’affichent avec des contours plus lisses.
+**Nouveautés de la rc.24.** Les extractions préservent mieux les calques et les liens. Si une copie simplifiée est nécessaire, le logiciel indique les pertes prévues avant confirmation. L’export signale les risques de chevauchement avec les champs et l’impression partielle isole mieux les pages sélectionnées.
 
-Pour convertir un fichier Office sous Windows, le complément facultatif utilise Docker Desktop en mode Linux. Le guide dans l’archive explique comment préparer l’image locale. [Télécharger le kit Office](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.23/a4i-pdf-0.1.38-rc.23-kit-office.zip)
+Pour convertir un fichier Office sous Windows, le complément facultatif utilise Docker Desktop en mode Linux. Le guide dans l’archive explique comment préparer l’image locale. [Télécharger le kit Office](https://github.com/ArnaudArtwai/a4i-pdf-distribution/releases/download/v0.1.38-rc.24/a4i-pdf-0.1.38-rc.24-kit-office.zip)
 
 ## Première utilisation
 
