@@ -1,0 +1,29 @@
+Package: a4i-pdf-archive
+Architecture: all
+Version: 0.1.38~rc.26+test
+Maintainer: artwaï
+Filename: pool/test/a4i-pdf-archive_0.1.38~rc.26+test_all.deb
+Size: 1076
+MD5sum: 68cc9ec8b9bf174c10d402157f83ca60
+SHA1: c63ff1c9301e980b75d8c2360e83d2e534b4a208
+SHA256: 2a086125196f0390c2158a121cd8b83a2d3c11046d12714b1122df69d15c5d93
+SHA512: 9d543e00fe8e17eb8e009dbf24fa406168f6507dbe879747a12c0c671ebef8f70ac8ec3801df37978c5150e14212562dd3487cf1f8e311e9cc80c37d51302f71
+Description: Activer le canal test de mises à jour Fichu PDF
+
+Package: a4i-pdf
+Architecture: amd64
+Version: 0.1.38~rc.26
+Priority: optional
+Section: utils
+Maintainer: artwaï
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libxkbcommon0, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxkbcommon-x11-0, openssl (>= 3), openssl (<< 4), tesseract-ocr, tesseract-ocr-fra, tesseract-ocr-eng, curl
+Recommends: xdg-desktop-portal, xdg-desktop-portal-gtk | xdg-desktop-portal-backend, gnome-keyring | org.freedesktop.secrets
+Suggests: libreoffice, bubblewrap
+Filename: pool/test/a4i-pdf_0.1.38~rc.26_amd64.deb
+Size: 13164018
+MD5sum: b6feda34630fc8bf8bf324a0896fad0f
+SHA1: 8cc65d36fbf6bcd56b8baf0e96818995374c9c9d
+SHA256: 41bb156c710de34633c65bcb283e55ef4ecc44d2fd9ccca2a71f4f73bc68ba1c
+SHA512: 9e639144568e50c2643384b3925415e06842ed221bf6dfd72d6d97accac8f188a8e9d21f7ed14d2be1f83dfce0fdde7a231a46b96f2017bcb7a238906268fffe
+Description: Fichu PDF, éditeur local de documents PDF
+
